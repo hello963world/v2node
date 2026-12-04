@@ -9,7 +9,7 @@ A V2Board node server based on a modified xray-core.
 ### One-Click Installation
 
 ```
-wget -N https://raw.githubusercontent.com/wyx2685/v2node/master/script/install.sh && bash install.sh
+wget -N https://raw.githubusercontent.com/hello963world/v2node/main/script/install.sh && bash install.sh
 ```
 
 ## Build
